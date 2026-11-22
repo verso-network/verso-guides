@@ -22,6 +22,11 @@ What you should see afterward.
 One action per step. Add a screenshot when the step is a click, not when it's typing.
 
 * * *
+## Things that save time (optional)
+
+Up to three shortcuts or habits. Leave the section out if there are none.
+
+* * *
 ## Ask your AI
 
 The same job, done by asking. Paste this:

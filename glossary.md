@@ -1,6 +1,6 @@
 # Glossary
 
-One sentence per word. Every word has its own link: click the heading and copy the address.
+One sentence per word. Every word has its own link: hover over the word's heading, click the link icon that appears beside it, and copy the address.
 
 ### branch
 A separate line of work inside a [repo](#repo), so you can try something without touching the version that works.

@@ -42,6 +42,8 @@ cd Desktop
 
 `cd` means "change folder". Run `pwd` again and the path now ends in Desktop.
 
+On a Mac, a box may pop up around now asking if Terminal can access files in your Desktop folder. Allow it.
+
 ### 5. Make a folder
 
 ```
