@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>sketch</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1/lib/p5.min.js"></script>
+  <style>
+    body { margin: 0; height: 100vh; display: grid; place-items: center; background: #111; }
+  </style>
+</head>
+<body>
+<script>
+// VERSO starter sketch. Guide: guides/generative-sketch.md
+// Same seed = same picture, every time. That's what makes it a collection.
+//   ?seed=7 in the address shows output 7
+//   R  new random seed      S  save this one as a PNG
+//   B  save outputs 1 to COUNT (for a generative collection)
+
+const COUNT = 10;
+const params = new URLSearchParams(location.search);
+let seed = Number(params.get("seed")) || Math.floor(Math.random() * 1e6);
+
+const palette = ["#0b0b0b", "#f2efe6", "#ff3b1f", "#1f4bff", "#ffd400", "#00b37a"];
+
+function setup() {
+  createCanvas(800, 800);
+  pixelDensity(1);
+  noLoop();
+}
+
+function draw() {
+  randomSeed(seed);
+  noiseSeed(seed);
+  document.title = "seed " + seed;
+
+  background(palette[0]);
+  noStroke();
+
+  // Change everything below this line. Use random() and noise(), never Math.random().
+  const circles = floor(random(3, 11));
+  for (let i = 0; i < circles; i++) {
+    const c = color(random(palette.slice(1)));
+    c.setAlpha(220);
+    fill(c);
+    circle(random(width), random(height), random(80, 600));
+  }
+}
+
+function keyPressed() {
+  if (key === "r") {
+    seed = Math.floor(Math.random() * 1e6);
+    history.replaceState(null, "", "?seed=" + seed);
+    redraw();
+  }
+  if (key === "s") saveCanvas(String(seed), "png");
+  if (key === "b") {
+    for (let s = 1; s <= COUNT; s++) {
+      seed = s;
+      redraw();
+      saveCanvas(String(s), "png");
+    }
+  }
+}
+</script>
+</body>
+</html>

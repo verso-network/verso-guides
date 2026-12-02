@@ -90,4 +90,4 @@ Once you have an AI coding tool, you won't type most of this yourself. But knowi
 
 [terminal](../glossary.md#terminal) · [command](../glossary.md#command) · [folder](../glossary.md#folder) · [path](../glossary.md#path)
 
-**Next:** GitHub: your account and first repo (coming)
+**Next:** [GitHub: your account and first repo](github-account.md)

@@ -1,0 +1,279 @@
+{
+  "name": "VERSO guides",
+  "for": "Artists new to making things with code and AI. Agents: read AGENTS.md before teaching from this file.",
+  "version": "2026-12-02",
+  "tracks": [
+    { "id": "basics", "title": "Basics", "learner_types_commands": true },
+    { "id": "ai", "title": "Making with AI", "learner_types_commands": false },
+    { "id": "make", "title": "Make things", "learner_types_commands": false },
+    { "id": "nft", "title": "NFTs", "learner_types_commands": false, "optional": true, "note": "Crypto is never required in VERSO. Only teach this track to people who ask for it." }
+  ],
+  "paths": {
+    "game": {
+      "for": "Wants to make a game",
+      "guides": ["terminal", "github-account", "git-basics", "ai-coding-tools", "working-with-ai", "secrets", "first-game", "publish-a-page", "credit-and-licenses", "asking-for-help"]
+    },
+    "generative-art": {
+      "for": "Wants to make generative or code-based art",
+      "guides": ["terminal", "github-account", "git-basics", "ai-coding-tools", "working-with-ai", "secrets", "generative-sketch", "publish-a-page", "credit-and-licenses", "asking-for-help"]
+    },
+    "website": {
+      "for": "Wants a portfolio or project page online",
+      "guides": ["terminal", "github-account", "git-basics", "ai-coding-tools", "working-with-ai", "secrets", "publish-a-page", "credit-and-licenses"]
+    },
+    "mint-quickly": {
+      "for": "Wants to mint their art as NFTs without writing code",
+      "guides": ["wallet-safety", "nfts-explained", "art-and-metadata", "credit-and-licenses", "mint-no-code"]
+    },
+    "own-contracts": {
+      "for": "Wants their own NFT contracts: 1/1s, generative collections, onchain art or editions",
+      "guides": ["terminal", "github-account", "git-basics", "ai-coding-tools", "working-with-ai", "secrets", "wallet-safety", "nfts-explained", "art-and-metadata", "deploy-a-contract", "one-of-one", "generative-sketch", "generative-collection", "onchain-svg", "editions", "before-mainnet"],
+      "note": "Skip the starters they don't need: one-of-one, generative-collection, onchain-svg and editions are alternatives. generative-sketch is only needed before generative-collection or onchain-svg."
+    },
+    "everything": {
+      "for": "Not sure yet, or wants the full tour",
+      "guides": ["terminal", "github-account", "git-basics", "github-tour", "pull-requests", "ai-coding-tools", "working-with-ai", "secrets", "asking-for-help", "publish-a-page", "generative-sketch", "first-game", "credit-and-licenses", "wallet-safety", "nfts-explained", "art-and-metadata", "mint-no-code", "deploy-a-contract", "one-of-one", "generative-collection", "onchain-svg", "editions", "before-mainnet"]
+    }
+  },
+  "guides": [
+    {
+      "id": "terminal",
+      "title": "The terminal",
+      "file": "guides/terminal.md",
+      "track": "basics",
+      "minutes": 10,
+      "needs": [],
+      "outcome": "Opened the terminal, moved around folders, made a folder for a first project.",
+      "check": "A folder my-first-thing exists on their Desktop (ls ~/Desktop/my-first-thing, or they see it), and they can say what pwd, ls and cd do."
+    },
+    {
+      "id": "github-account",
+      "title": "GitHub: your account and first repo",
+      "file": "guides/github-account.md",
+      "track": "basics",
+      "minutes": 10,
+      "needs": [],
+      "outcome": "A GitHub account with two-factor on, and a first repo online.",
+      "check": "They share the link to their my-first-thing repo, and confirm two-factor is on and recovery codes are saved somewhere off the computer. Don't ask to see the codes."
+    },
+    {
+      "id": "git-basics",
+      "title": "Git basics: save, undo, send",
+      "file": "guides/git-basics.md",
+      "track": "basics",
+      "minutes": 15,
+      "needs": ["terminal", "github-account"],
+      "outcome": "Their repo cloned to their computer, a change committed and pushed.",
+      "check": "In the cloned repo, git log --oneline shows a commit they made, and git status says the branch is up to date with origin."
+    },
+    {
+      "id": "github-tour",
+      "title": "Find your way around GitHub",
+      "file": "guides/github-tour.md",
+      "track": "basics",
+      "minutes": 10,
+      "needs": ["github-account"],
+      "outcome": "Can open any repo and tell what it is, whether it's alive, and how to use it.",
+      "check": "Looking at the p5.js repo, they can say its license and roughly when it last changed, and where to look when something breaks (Issues)."
+    },
+    {
+      "id": "pull-requests",
+      "title": "Your first pull request",
+      "file": "guides/pull-requests.md",
+      "track": "basics",
+      "minutes": 10,
+      "needs": ["github-account"],
+      "outcome": "Suggested a change to someone else's project with a pull request.",
+      "check": "They share the link to a pull request they opened."
+    },
+    {
+      "id": "ai-coding-tools",
+      "title": "Pick an AI coding tool",
+      "file": "guides/ai-coding-tools.md",
+      "track": "ai",
+      "minutes": 10,
+      "needs": ["terminal", "git-basics"],
+      "outcome": "Knows the three kinds of AI coding tool and has one installed.",
+      "check": "An AI tool made a commit in one of their project folders (git log shows it) and they've looked at the change with git diff."
+    },
+    {
+      "id": "working-with-ai",
+      "title": "Working with AI",
+      "file": "guides/working-with-ai.md",
+      "track": "ai",
+      "minutes": 10,
+      "needs": ["ai-coding-tools"],
+      "outcome": "Has the habits of vibe coding: small asks, save points, describing what they see.",
+      "check": "They can describe the loop (small ask, look, say what you see, commit, undo) in their own words."
+    },
+    {
+      "id": "secrets",
+      "title": "Keep your secrets secret",
+      "file": "guides/secrets.md",
+      "track": "ai",
+      "minutes": 10,
+      "needs": ["git-basics"],
+      "outcome": "Knows what a secret is, where it goes, where it never goes, and what to do if one leaks.",
+      "check": "In a project of theirs, .gitignore lists .env, git status doesn't show .env, and git log --all -- .env prints nothing. Never open the .env file itself.",
+      "important": true
+    },
+    {
+      "id": "asking-for-help",
+      "title": "Ask for help well",
+      "file": "guides/asking-for-help.md",
+      "track": "ai",
+      "minutes": 5,
+      "needs": [],
+      "outcome": "Can write a help post someone can answer quickly.",
+      "check": "They know the four parts of a help post, and that nobody helping will ever need their seed phrase or private key."
+    },
+    {
+      "id": "publish-a-page",
+      "title": "Put a page online",
+      "file": "guides/publish-a-page.md",
+      "track": "make",
+      "minutes": 10,
+      "needs": ["git-basics"],
+      "outcome": "Something they made is online at a real address, for free.",
+      "check": "Their https://USERNAME.github.io/REPO/ address loads in a browser (curl -sI returns 200)."
+    },
+    {
+      "id": "generative-sketch",
+      "title": "Make a generative sketch",
+      "file": "guides/generative-sketch.md",
+      "track": "make",
+      "minutes": 15,
+      "needs": [],
+      "uses": ["examples/generative-sketch/index.html"],
+      "outcome": "A sketch that draws a new picture from every seed, and the same picture for the same seed.",
+      "check": "Saving ?seed=7 twice gives two identical PNGs, and they've changed the drawing to make it their own."
+    },
+    {
+      "id": "first-game",
+      "title": "Make a tiny game",
+      "file": "guides/first-game.md",
+      "track": "make",
+      "minutes": 180,
+      "needs": ["ai-coding-tools", "working-with-ai"],
+      "outcome": "A small browser game with their own art in it, online.",
+      "check": "The game runs in a browser with a goal, a way to lose and their own art, and it's committed. Online too if they did publish-a-page."
+    },
+    {
+      "id": "credit-and-licenses",
+      "title": "Credit and licenses",
+      "file": "guides/credit-and-licenses.md",
+      "track": "make",
+      "minutes": 10,
+      "needs": [],
+      "outcome": "Knows what they can use from others, how to license their own work, and what owning an NFT means.",
+      "check": "A repo of theirs has a LICENSE file, and the README says the license for code and for art."
+    },
+    {
+      "id": "wallet-safety",
+      "title": "Wallet safety",
+      "file": "guides/wallet-safety.md",
+      "track": "nft",
+      "minutes": 15,
+      "needs": [],
+      "outcome": "Wallets split by job so one mistake can't take everything; knows the scams that hit artists.",
+      "check": "They confirm their seed phrase is on paper or metal only, and that they have separate vault and daily wallets. Never ask to see a seed phrase or key, not even part of one.",
+      "important": true
+    },
+    {
+      "id": "nfts-explained",
+      "title": "What an NFT actually is",
+      "file": "guides/nfts-explained.md",
+      "track": "nft",
+      "minutes": 10,
+      "needs": [],
+      "outcome": "Understands contract, token and metadata, and the main words.",
+      "check": "They can explain where an NFT's image actually lives, and why a testnet comes first."
+    },
+    {
+      "id": "art-and-metadata",
+      "title": "Art and metadata",
+      "file": "guides/art-and-metadata.md",
+      "track": "nft",
+      "minutes": 15,
+      "needs": ["nfts-explained"],
+      "outcome": "Artwork and metadata stored somewhere that lasts, with a link ready to mint.",
+      "check": "Their metadata link opens through a gateway as valid JSON, and its image link shows the art."
+    },
+    {
+      "id": "mint-no-code",
+      "title": "Mint without code",
+      "file": "guides/mint-no-code.md",
+      "track": "nft",
+      "minutes": 20,
+      "needs": ["wallet-safety", "art-and-metadata"],
+      "outcome": "Minted a piece into their own contract with a creator tool.",
+      "check": "The contract page on the chain's explorer shows them as owner and shows the mint."
+    },
+    {
+      "id": "deploy-a-contract",
+      "title": "Deploy a contract",
+      "file": "guides/deploy-a-contract.md",
+      "track": "nft",
+      "minutes": 30,
+      "needs": ["terminal", "wallet-safety", "secrets", "art-and-metadata"],
+      "uses": ["contracts/src/OneOfOne.sol", "contracts/test/Starters.t.sol"],
+      "outcome": "Their own NFT contract live on a testnet, a token minted from it.",
+      "check": "cast call CONTRACT \"tokenURI(uint256)(string)\" 1 --rpc-url TESTNET_RPC prints their metadata link, and the deployer keystore file is backed up. Testnet only."
+    },
+    {
+      "id": "one-of-one",
+      "title": "Starter contract: 1/1s",
+      "file": "guides/one-of-one.md",
+      "track": "nft",
+      "minutes": 15,
+      "needs": ["deploy-a-contract"],
+      "uses": ["contracts/src/OneOfOne.sol"],
+      "outcome": "Their own contract for one-of-one pieces.",
+      "check": "On a testnet, tokenURI(1) returns their metadata link and ownerOf(1) is the wallet they minted to."
+    },
+    {
+      "id": "generative-collection",
+      "title": "Starter contract: generative collection",
+      "file": "guides/generative-collection.md",
+      "track": "nft",
+      "minutes": 60,
+      "needs": ["generative-sketch", "art-and-metadata", "deploy-a-contract"],
+      "uses": ["contracts/src/GenerativeCollection.sol", "examples/make-metadata.mjs", "examples/generative-sketch/index.html"],
+      "outcome": "A collection from their sketch with a public mint, a reveal, and frozen art.",
+      "check": "On a testnet, a minted token's tokenURI points into their metadata folder after reveal, every metadata file opens, and metadataFrozen() is true."
+    },
+    {
+      "id": "onchain-svg",
+      "title": "Starter contract: onchain SVG",
+      "file": "guides/onchain-svg.md",
+      "track": "nft",
+      "minutes": 90,
+      "needs": ["generative-sketch", "deploy-a-contract"],
+      "uses": ["contracts/src/OnchainSVG.sol"],
+      "outcome": "A generative collection the contract draws itself.",
+      "check": "forge test passes with their drawing, and on a testnet tokenURI(1) decodes to valid JSON whose image is their SVG."
+    },
+    {
+      "id": "editions",
+      "title": "Starter contract: editions",
+      "file": "guides/editions.md",
+      "track": "nft",
+      "minutes": 20,
+      "needs": ["art-and-metadata", "deploy-a-contract"],
+      "uses": ["contracts/src/Editions.sol"],
+      "outcome": "A contract selling open or limited editions.",
+      "check": "On a testnet, balanceOf(their wallet, 1) shows the copies they minted."
+    },
+    {
+      "id": "before-mainnet",
+      "title": "Before mainnet",
+      "file": "guides/before-mainnet.md",
+      "track": "nft",
+      "minutes": 30,
+      "needs": ["deploy-a-contract"],
+      "outcome": "Everything checked before a contract touches real money or real art.",
+      "check": "Every box in the checklist is ticked, including a review by a different AI or a person. Only after this, and only if they ask, does mainnet come up.",
+      "important": true
+    }
+  ]
+}

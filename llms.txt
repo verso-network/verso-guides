@@ -1,0 +1,51 @@
+# VERSO guides
+
+> Short guides for artists new to making things with code and AI: the terminal, GitHub and git, working with AI coding tools, keeping secrets safe, generative art, small games, and (optional) NFTs with starter contracts.
+
+Agents: read AGENTS.md first. It says how to walk a learner through these guides. curriculum.json has the order, prerequisites and completion checks.
+
+## For agents
+
+- [AGENTS.md](AGENTS.md): how to teach from this repo, and the safety rules
+- [curriculum.json](curriculum.json): every guide, paths by goal, checks
+- [glossary.md](glossary.md): one-sentence definitions
+
+## Basics
+
+- [The terminal](guides/terminal.md): Opened the terminal, moved around folders, made a folder for a first project.
+- [GitHub: your account and first repo](guides/github-account.md): A GitHub account with two-factor on, and a first repo online.
+- [Git basics: save, undo, send](guides/git-basics.md): Their repo cloned to their computer, a change committed and pushed.
+- [Find your way around GitHub](guides/github-tour.md): Can open any repo and tell what it is, whether it's alive, and how to use it.
+- [Your first pull request](guides/pull-requests.md): Suggested a change to someone else's project with a pull request.
+
+## Making with AI
+
+- [Pick an AI coding tool](guides/ai-coding-tools.md): Knows the three kinds of AI coding tool and has one installed.
+- [Working with AI](guides/working-with-ai.md): Has the habits of vibe coding: small asks, save points, describing what they see.
+- [Keep your secrets secret](guides/secrets.md): Knows what a secret is, where it goes, where it never goes, and what to do if one leaks.
+- [Ask for help well](guides/asking-for-help.md): Can write a help post someone can answer quickly.
+
+## Make things
+
+- [Put a page online](guides/publish-a-page.md): Something they made is online at a real address, for free.
+- [Make a generative sketch](guides/generative-sketch.md): A sketch that draws a new picture from every seed, and the same picture for the same seed.
+- [Make a tiny game](guides/first-game.md): A small browser game with their own art in it, online.
+- [Credit and licenses](guides/credit-and-licenses.md): Knows what they can use from others, how to license their own work, and what owning an NFT means.
+
+## NFTs
+
+- [Wallet safety](guides/wallet-safety.md): Wallets split by job so one mistake can't take everything; knows the scams that hit artists.
+- [What an NFT actually is](guides/nfts-explained.md): Understands contract, token and metadata, and the main words.
+- [Art and metadata](guides/art-and-metadata.md): Artwork and metadata stored somewhere that lasts, with a link ready to mint.
+- [Mint without code](guides/mint-no-code.md): Minted a piece into their own contract with a creator tool.
+- [Deploy a contract](guides/deploy-a-contract.md): Their own NFT contract live on a testnet, a token minted from it.
+- [Starter contract: 1/1s](guides/one-of-one.md): Their own contract for one-of-one pieces.
+- [Starter contract: generative collection](guides/generative-collection.md): A collection from their sketch with a public mint, a reveal, and frozen art.
+- [Starter contract: onchain SVG](guides/onchain-svg.md): A generative collection the contract draws itself.
+- [Starter contract: editions](guides/editions.md): A contract selling open or limited editions.
+- [Before mainnet](guides/before-mainnet.md): Everything checked before a contract touches real money or real art.
+
+## Code
+
+- [contracts/](contracts/README.md): four starter NFT contracts with tests
+- [examples/](examples/): a p5.js starter sketch and a metadata script

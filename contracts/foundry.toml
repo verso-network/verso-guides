@@ -1,0 +1,6 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+# "cancun" runs on every chain that matters right now. Newer settings can fail on some chains.
+evm_version = "cancun"
