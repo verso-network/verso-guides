@@ -12,8 +12,8 @@ Tools change every few months, so this guide is about kinds, not winners. Ask in
 | Kind | What it is | Good for | Examples (Dec 2026) |
 |---|---|---|---|
 | **Chat** | A website you talk to. You copy code in and out | Questions, learning, one-file sketches | Claude, ChatGPT, Gemini |
-| **Editor** | A code editor with AI built in. You see the files and the changes | Watching what happens, small projects | Cursor, VS Code with Copilot |
-| **Agent** | Runs in the terminal, reads and edits your whole project, runs commands | Real projects, games, sites, contracts | Claude Code, Codex |
+| **Editor** | A code editor with AI built in. You see the files and the changes | Watching what happens, small projects | VS Code with Copilot, Antigravity, Grok Build (was Cursor), Devin (was Windsurf) |
+| **Agent** | Runs in the terminal, reads and edits your whole project, runs commands | Real projects, games, sites, contracts | Claude Code, Codex, Antigravity CLI (was Gemini CLI) |
 
 **Where to start:** a chat to learn the words, then an agent once you have a repo. Agents do the most, and the git guides you just did are what keep them safe.
 
