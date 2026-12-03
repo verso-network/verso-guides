@@ -6,19 +6,24 @@ Short guides for people who are new to making things with code and AI, artists f
 
 These guides are set up so an AI coding agent can walk you through them, one step at a time, checking your work as you go.
 
-1. Make sure you can open this repo on GitHub (it's private for now: ask a mod for access).
-2. Open the terminal ([The terminal](guides/terminal.md) shows how) and run:
+The guides are public: anyone can read them here or copy them, no account or invite needed.
+
+1. Open the terminal ([The terminal](guides/terminal.md) shows how) and run:
 
    ```
-   gh repo clone verso-network/verso-guides ~/verso-guides
+   git clone https://github.com/verso-network/verso-guides.git ~/verso-guides
    cd ~/verso-guides
    ```
 
-3. Start your AI agent in that folder and say:
+2. Start your AI agent in that folder and say:
 
    > Walk me through the VERSO guides.
 
 It reads [AGENTS.md](AGENTS.md), asks what you want to make, picks the guides you need, and keeps your progress in `~/verso/verso-progress.md` so you can stop and pick up later. Your own projects go in `~/verso`, never in this folder.
+
+Don't want to download anything? If your AI can browse the web, give it the link instead:
+
+> Read AGENTS.md and curriculum.json at https://github.com/verso-network/verso-guides and walk me through the VERSO guides.
 
 No agent yet? Start with the first three guides on your own, then [Pick an AI coding tool](guides/ai-coding-tools.md). Or paste a guide into any AI chat and say "walk me through this one step at a time".
 
