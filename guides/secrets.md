@@ -50,7 +50,7 @@ Commit a `.env.example` with the names and fake values (`OPENAI_API_KEY=your-key
 ### 4. Never paste a secret into
 
 - an AI chat or agent prompt ("here's my key, set it up") — put it in `.env` yourself and tell the AI the variable's name
-- Discord, including #help. Screenshots too: crop or blur first
+- a chat, forum or help post, anywhere. Screenshots too: crop or blur first
 - a screen share with your `.env` or terminal history visible
 - code in a public repo, a website's JavaScript, or a game build. Anything shipped to players' browsers can be read by them
 
@@ -68,7 +68,7 @@ Do these in order, fast:
 1. **Kill it at the source.** Go to the service and revoke or rotate the key. For a wallet: move everything out to a new wallet now, from a different device if you think the computer is compromised.
 2. **Then** clean up. Deleting the file or commit is not enough: the key is in the history and already copied. Revoking is what actually protects you.
 3. **Check for damage:** the service's usage or billing page, or the wallet on a block explorer.
-4. **Tell a mod** if it was posted in the Discord, so the message goes.
+4. **Delete the message** if you posted it in a chat or forum. If you can't, ask a moderator there to.
 
 GitHub's push protection blocks many known key formats on public repos. It's a safety net, not a plan.
 
@@ -82,11 +82,11 @@ GitHub's push protection blocks many known key formats on public repos. It's a s
 
 - **Not sure if `.env` was ever committed?** → `git log --all -- .env` lists every commit that touched it. Empty means never.
 - **`.env` shows in `git status` even though it's in .gitignore** → it was committed before. Run `git rm --cached .env`, commit, then rotate the key anyway, since it's in the history.
-- **You pushed a key to a public repo** → step 1 above, now. Then ask in #help how to scrub history if you want, but the key is already dead to you.
+- **You pushed a key to a public repo** → step 1 above, now. Then ask your AI how to scrub it from the history if you want, but the key is already dead to you.
 
 * * *
 ## Words used
 
 [API key](../glossary.md#api-key) · [.env](../glossary.md#env) · [.gitignore](../glossary.md#gitignore) · [private key](../glossary.md#private-key) · [seed phrase](../glossary.md#seed-phrase)
 
-**Next:** [Ask for help well](asking-for-help.md)
+**Next:** [Get unstuck](asking-for-help.md)

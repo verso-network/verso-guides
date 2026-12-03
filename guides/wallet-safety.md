@@ -51,7 +51,7 @@ It can't see everything: a signed "permit" that hasn't been used yet doesn't sho
 ## The scams that hit artists
 
 - **"Free mint" / "claim your airdrop" / "your wallet needs validating"** from DMs, replies or a hacked friend's account.
-- **Fake support** that DMs you after you ask a question publicly. Real help is in #help, in the open.
+- **Fake support** that DMs you after you ask a question publicly. Real help happens in the open, where others can see it.
 - **Fake collectors**: "I'll buy your piece for 5 ETH, just mint it on this site first."
 - **"Test our game / download our build"**: a program that steals wallets and passwords from your computer.
 - **Fake installers** for wallets and AI tools from ads or search results. Type the address yourself.
@@ -67,7 +67,7 @@ It can't see everything: a signed "permit" that hasn't been used yet doesn't sho
 
 1. **Move what's left** to a fresh wallet with a new seed phrase, from a device you trust. Don't wait to understand it first.
 2. **Revoke approvals** on the old wallet at revoke.cash.
-3. **Tell a mod**, so the scam gets flagged for everyone else.
+3. **Warn people** wherever the scam reached you, and report the account there, so it gets flagged for everyone else.
 
 * * *
 ## Words used

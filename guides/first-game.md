@@ -43,7 +43,7 @@ Feel is what separates a test from a game. Pick one at a time:
 
 ### 6. Put it online
 
-Follow [Put a page online](publish-a-page.md). Post the link in #finished.
+Follow [Put a page online](publish-a-page.md). Then send the link to someone: a game isn't finished until someone else has played it.
 
 * * *
 ## Things that save time

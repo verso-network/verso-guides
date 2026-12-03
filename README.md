@@ -42,7 +42,7 @@ To get updates to the guides later: `cd ~/verso-guides` then `git pull`.
 6. [Pick an AI coding tool](guides/ai-coding-tools.md)
 7. [Working with AI](guides/working-with-ai.md)
 8. [Keep your secrets secret](guides/secrets.md) ← read this one even if you skip the rest
-9. [Ask for help well](guides/asking-for-help.md)
+9. [Get unstuck](guides/asking-for-help.md)
 
 ## 3. Make things
 
@@ -69,4 +69,4 @@ To get updates to the guides later: `cd ~/verso-guides` then `git pull`.
 
 ## Something wrong or unclear?
 
-Say so in the guide's post in the VERSO Discord. If you want to fix it yourself, that's a good first contribution: [Your first pull request](guides/pull-requests.md) shows how.
+[Open an issue](https://github.com/verso-network/verso-guides/issues) and say which guide and which step. If you want to fix it yourself, that's a good first contribution: [Your first pull request](guides/pull-requests.md) shows how.

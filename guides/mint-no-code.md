@@ -15,7 +15,7 @@ Several have been around for years, for example **Manifold**, **Transient Labs**
 - **Does it support your chain?**
 - **Where does it store the art?** Arweave or IPFS, not its own servers.
 
-Things change: ask in #help what people are using now.
+Things change: check each tool's own site for what it supports and charges today, and ask artists you trust what they're using now.
 
 * * *
 ## Steps

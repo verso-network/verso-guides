@@ -42,7 +42,7 @@ Delete the example files `src/Counter.sol`, `test/Counter.t.sol` and `script/Cou
 evm_version = "cancun"
 ```
 
-It keeps the compiled contract to features that Ethereum and most chains built on it have supported since 2024. If your chain's docs say it's on an older version (look for "EVM version" or "Cancun"), ask in #help before deploying there.
+It keeps the compiled contract to features that Ethereum and most chains built on it have supported since 2024. If your chain's docs say it's on an older version (look for "EVM version" or "Cancun"), check which version it supports before deploying there. [Get unstuck](asking-for-help.md) shows how to have your AI read the chain's current docs.
 
 ### 3. Add a starter contract
 

@@ -42,7 +42,7 @@ Say both in your README: "Code: MIT. Art: all rights reserved."
 * * *
 ## Crediting AI and collaborators
 
-People in the scene care who made what. Credit collaborators by name and link. For AI, follow the server rules in #start-here and the rules of where you post or mint, since platforms differ.
+People in the scene care who made what. Credit collaborators by name and link. For AI, say what you used, and follow the rules of wherever you post or mint, since platforms and communities differ.
 
 * * *
 ## Ask your AI

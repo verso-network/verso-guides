@@ -4,7 +4,7 @@
 
 **Time:** about 10 minutes · **You need:** [The terminal](terminal.md), [Git basics](git-basics.md)
 
-Tools change every few months, so this guide is about kinds, not winners. Ask in the Discord what people are using right now.
+Tools change every few months, so this guide is about kinds, not winners. To see what's current, ask people who make things what they use, and check each tool's own site.
 
 * * *
 ## The three kinds
@@ -64,7 +64,7 @@ The first shows its commit. The second shows exactly what it changed.
 * * *
 ## If it went wrong
 
-- **"command not found" after installing** → close the terminal and open a new one. Still nothing: ask in the Discord with the exact message.
+- **"command not found" after installing** → close the terminal and open a new one. Still nothing: search the tool's install docs for the exact message ([Get unstuck](asking-for-help.md)).
 - **It edited files you didn't want touched** → `git restore .` throws away everything since the last commit. That's why you commit often.
 
 * * *

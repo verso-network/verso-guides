@@ -37,7 +37,7 @@ The same job, done by asking. Paste this:
 ## If it went wrong
 
 - **What you see** → what it means and what to do.
-- Up to three. More than that belongs in the Discord thread.
+- Up to three. For anything else, link to [Get unstuck](asking-for-help.md).
 
 * * *
 ## Words used

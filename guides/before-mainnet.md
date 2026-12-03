@@ -14,7 +14,7 @@ A deployed contract can't be edited. A mistake that costs nothing on a testnet c
 - [ ] It started from a starter here or another well-known base (OpenZeppelin), not from scratch.
 - [ ] `forge test` passes, and there's a test for every rule you care about: supply cap, price, who can mint, withdraw, freeze.
 - [ ] You've asked a **different** AI from the one that wrote it to review it (prompt below).
-- [ ] If it holds more money than you'd shrug at losing, a person who knows Solidity has read it. Ask in #help.
+- [ ] If it holds more money than you'd shrug at losing, a person who knows Solidity has read it. An AI review doesn't count for this one.
 
 ### The full run on a testnet
 
@@ -66,4 +66,4 @@ Ask the writer to fix what's real, run the tests again, and redo the testnet run
 
 [mainnet](../glossary.md#mainnet) · [testnet](../glossary.md#testnet) · [wei](../glossary.md#wei) · [royalties](../glossary.md#royalties)
 
-**Next:** make something and post it in #finished.
+**Next:** make something and show it to people.

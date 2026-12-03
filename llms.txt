@@ -23,7 +23,7 @@ Agents: read AGENTS.md first. It says how to walk a learner through these guides
 - [Pick an AI coding tool](guides/ai-coding-tools.md): Knows the three kinds of AI coding tool and has one installed.
 - [Working with AI](guides/working-with-ai.md): Has the habits of vibe coding: small asks, save points, describing what they see.
 - [Keep your secrets secret](guides/secrets.md): Knows what a secret is, where it goes, where it never goes, and what to do if one leaks.
-- [Ask for help well](guides/asking-for-help.md): Can write a help post someone can answer quickly.
+- [Get unstuck](guides/asking-for-help.md): Has a routine for solving a problem with their AI, finding answers themselves, and asking a person well.
 
 ## Make things
 

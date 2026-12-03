@@ -1,7 +1,7 @@
 {
   "name": "VERSO guides",
   "for": "Artists new to making things with code and AI. Agents: read AGENTS.md before teaching from this file.",
-  "version": "2026-12-02",
+  "version": "2026-12-03",
   "tracks": [
     { "id": "basics", "title": "Basics", "learner_types_commands": true },
     { "id": "ai", "title": "Making with AI", "learner_types_commands": false },
@@ -119,13 +119,13 @@
     },
     {
       "id": "asking-for-help",
-      "title": "Ask for help well",
+      "title": "Get unstuck",
       "file": "guides/asking-for-help.md",
       "track": "ai",
-      "minutes": 5,
-      "needs": [],
-      "outcome": "Can write a help post someone can answer quickly.",
-      "check": "They know the four parts of a help post, and that nobody helping will ever need their seed phrase or private key."
+      "minutes": 10,
+      "needs": ["working-with-ai"],
+      "outcome": "Has a routine for solving a problem with their AI, finding answers themselves, and asking a person well.",
+      "check": "They can say the four things to give when stuck (making, did, happened, expected), what to do after two failed fixes (go back to the last commit, start a new conversation), and that nobody helping will ever need their seed phrase or private key."
     },
     {
       "id": "publish-a-page",
